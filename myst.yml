@@ -68,6 +68,10 @@ project:
           file: vector-reads/03-bdh-cq.md
         - title: "LEANN: The Vector Index That Deletes Its Own Embeddings"
           file: vector-reads/04-leann.md
+        - title: "MiniMax Sparse Attention: Looking at 2,048 of a Million Tokens, and Still Matching Full Attention"
+          file: vector-reads/05-minimax-sparse-attention.md
+        - title: "Speculative Decoding: The Speedup That Shrinks the Moment You Actually Batch Requests"
+          file: vector-reads/06-speculative-decoding.md
     - title: "Agentic AI: An Interactive Course"
       children:
         - title: "Series Overview"

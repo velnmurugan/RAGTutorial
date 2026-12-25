@@ -38,4 +38,20 @@ them, shrinking a 188GB index to 4GB with identical accuracy. MLSys 2026
 Best Research Paper.
 :::
 
+:::{card} MiniMax Sparse Attention: Looking at 2,048 of a Million Tokens, and Still Matching Full Attention
+:link: 05-minimax-sparse-attention.md
+
+A learned indexer picks the 16 blocks of context (2,048 tokens) actually
+worth attending to out of a million, cutting attention compute 28.4x
+while matching full attention's quality.
+:::
+
+:::{card} Speculative Decoding: The Speedup That Shrinks the Moment You Actually Batch Requests
+:link: 06-speculative-decoding.md
+
+The first systematic study of speculative decoding on a production
+serving engine finds the speedup you've seen in papers was measured at
+batch size 1, and shrinks hard under real concurrent load.
+:::
+
 ::::
