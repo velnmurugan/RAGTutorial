@@ -27,4 +27,4 @@
   publish = "_build/html"
 
 [build.environment]
-  NODE_VERSION = "20"
+  NODE_VERSION = "22"
