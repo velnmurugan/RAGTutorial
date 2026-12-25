@@ -30,4 +30,12 @@ tasks from examples with no weight updates, and beats every prior
 cost-accuracy point on ARC-AGI-1.
 :::
 
+:::{card} LEANN: The Vector Index That Deletes Its Own Embeddings
+:link: 04-leann.md
+
+A vector index that recomputes embeddings on the fly instead of storing
+them, shrinking a 188GB index to 4GB with identical accuracy. MLSys 2026
+Best Research Paper.
+:::
+
 ::::

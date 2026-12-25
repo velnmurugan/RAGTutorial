@@ -66,6 +66,8 @@ project:
           file: vector-reads/02-cuda-agent.md
         - title: "BDH-CQ: A Reasoning Model That Never Says a Word While It Thinks"
           file: vector-reads/03-bdh-cq.md
+        - title: "LEANN: The Vector Index That Deletes Its Own Embeddings"
+          file: vector-reads/04-leann.md
     - title: "Agentic AI: An Interactive Course"
       children:
         - title: "Series Overview"
